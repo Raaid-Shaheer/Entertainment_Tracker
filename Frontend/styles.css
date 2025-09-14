@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Impact, 'Arial Black', sans-serif;
+  background: radial-gradient(circle at center, #000 0%, #111 100%);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: left;
+  padding: 20%;
+}
+
+.title{
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+  text-shadow: 0 0 5px blue, 0 0 20px green;
+  text-align: left;
+  
+}
+
+/* Character Grid */
+
+.genre-selection{
+  display: grid;
+  width: 50%;
+  grid-template-columns: repeat(2,150px);
+  gap: 20px;
+  justify-content:left;
+  margin-bottom: 40px;
+}
+.genre{
+  background: rgba(255,255,255,0.05);
+  border: 2px solid #555;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.genre img{
+  width: 100%;
+  border-radius: 6px;
+}
+.genre p{
+  margin-top: 8px;
+  font-size: 1rem;
+  text-shadow: 0 0 5px lightgrey;
+}
+
+/* HOVER EFFECTS */
+
+.genre:hover{
+  transform: scale(1.2);
+  border-color: lightpink;
+  box-shadow: 0 0 15px lightpink;
+  background-color: beige;
+  color: coral;
+}
+
+.genre.active{
+  border-color: red;
+  box-shadow: 0 0 20px red ;
+}
+
+#preview{
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+#preview img{
+  width: 100%;
+  height: auto;
+  border-radius: 10%;
+}
