@@ -8,7 +8,7 @@ body{
   font-family: Impact, 'Arial Black', sans-serif;
   background: radial-gradient(circle at center, #000 0%, #111 100%);
   color: #fff;
-  text-align: center;
+  text-align: left;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -31,10 +31,11 @@ body{
   flex-wrap: wrap; /* allows stacking on small widths*/
   justify-content: space-between;
   align-items: flex-start;
-  gap: 20px;
+  gap: 10px;
   width: 100%;
   padding: 10px 100px;
   box-sizing: border-box;
+  transition: all 0.5s ease;
   
 
 }
@@ -44,8 +45,7 @@ body{
 .genre-selection{
   display: grid;
   grid-template-columns: repeat(auto-fit,minmax(170px,1.5fr));
-  gap: 45px;
-  flex: 0 0 auto;
+  gap: 40px;
   max-width: 400px;
 }
 .genre{
@@ -54,7 +54,6 @@ body{
   height: 100px;
   width: 80px;
   border-radius: 10px;
-  padding: 2px;
   cursor: pointer;
   transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
@@ -92,13 +91,11 @@ body{
   align-items: center;
 }
 #preview{
-   flex: 0 1 370px;       /* starting width */
+  flex: 0 1 auto;       /* starting width */
   width: 100%;            /* flexible width */
   max-width: 400px;       /* max width on large screens */
-  min-width: 200px;       /* minimum width */
-  
-  aspect-ratio: 5/7;      /* narrower width relative to height → taller preview */
-  min-height: 500px;       /* always at least 500px tall */
+  min-width: 50px;       /* minimum width */
+  aspect-ratio: 7/10;      /* narrower width relative to height → taller preview */
   max-height: 80vh;        /* prevents overflowing viewport */
   border: 3px solid #fff;
   border-radius: 10px;
@@ -110,12 +107,13 @@ body{
   
   margin-left: auto;       /* pushes to right */
   margin-right: 10px;     /* 10px from edge */
+  transition: all 0.5s ease;
 }
 
 #preview img{
   width: 100%;
   height: 100%;
-  border-radius: 0;
+  object-fit: cover;
 }
 
 /* shrink preview proportionally when browser is resized */
@@ -141,7 +139,7 @@ body{
   }
   #preview{
     margin-top: 20px;
-    width: 90%;
+    width: 50%;
     height: auto;
   }
 }
