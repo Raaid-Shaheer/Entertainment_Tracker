@@ -4,18 +4,22 @@
   <meta charset="UTF-8">
   <title>Anime Details</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
 </head>
 <body>
-  <h1>Book Details</h1>
+  <h1>Anime Details</h1>
   <section class="get-details">
-    <form action="/submit-form" method="post">
-    <label>Book Name:</label>
+    <!-- change the method to post when connecting the backend -->
+    <form action="submit.html" method="get">
+    <label>Anime Name:</label>
     <input type="text" placeholder="Enter the name of the Anime"><br><br>
     <label>Rating:</label>
     <input type="text" placeholder="A number between 0-10"><br><br>
+    <label>Review:</label>
+    <input type="text" placeholder="What you liked and disliked about the anime"><br><br>
     <input type="Submit" value="Submit">
     </form>
-    
     
   </section>
 </body>
